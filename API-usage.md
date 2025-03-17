@@ -1,3 +1,5 @@
+Also see: [README.md](https://github.com/scimma/heroic/blob/main/README.md)
+
 # Status and Capability
 The TelescopeStatus or InstrumentCapability contain a date field (date a record is created). Both models may contain historical data. To get the "current" status or capability, retrieve the record with the latest date.
 
